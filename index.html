@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Mini Blog</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container">
+			<div class="brand">
+				<div class="logo" aria-hidden="true">
+					<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" title="Documentação HTML — MDN (pt-BR)" target="_blank" rel="noopener noreferrer"><img class="tech-logo" src="assets/html5.svg" alt="Logo HTML5 — documentação MDN em português" title="Logo HTML5 — documentação MDN em português"></a>
+					<a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" title="Documentação CSS — MDN (pt-BR)" target="_blank" rel="noopener noreferrer"><img class="tech-logo" src="assets/css3.svg" alt="Logo CSS3 — documentação MDN em português" title="Logo CSS3 — documentação MDN em português"></a>
+					<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" title="Documentação JavaScript — MDN (pt-BR)" target="_blank" rel="noopener noreferrer"><img class="tech-logo" src="assets/js.svg" alt="Logo JavaScript — documentação MDN em português" title="Logo JavaScript — documentação MDN em português"></a>
+					<a href="https://docs.python.org/pt-br/" title="Documentação Python — docs oficiais (pt-BR)" target="_blank" rel="noopener noreferrer"><img class="tech-logo" src="assets/python.svg" alt="Logo Python — documentação oficial em português" title="Logo Python — documentação oficial em português"></a>
+				</div>
+				<div class="brand-text" style="position:relative;z-index:3">
+					<h1>Mini Blog</h1>
+					<p class="subtitle">Importância de aprender HTML, CSS, JavaScript e Python</p>
+				</div>
+			</div>
+			<div class="code-anim" aria-hidden="true">
+				<span>&lt;HTML/&gt; &nbsp; &lt;CSS/&gt; &nbsp; JS() &nbsp; python &nbsp; &lt;div&gt; &nbsp; &lt;/&gt; &nbsp;</span>
+				<span>&lt;HTML/&gt; &nbsp; &lt;CSS/&gt; &nbsp; JS() &nbsp; python &nbsp; &lt;div&gt; &nbsp; &lt;/&gt; &nbsp;</span>
+				<span>&lt;HTML/&gt; &nbsp; &lt;CSS/&gt; &nbsp; JS() &nbsp; python &nbsp; &lt;div&gt; &nbsp; &lt;/&gt; &nbsp;</span>
+			</div>
+		</div>
+	</header>
+
+	<main class="container layout-grid">
+		<div class="main-content">
+			<section class="composer">
+				<h2>Escreva um post</h2>
+				<form id="postForm">
+					<input id="title" type="text" placeholder="Título" required>
+					<label class="file-label">
+						<span>Escolha uma imagem (opcional)</span>
+						<input id="image" type="file" accept="image/*">
+					</label>
+					<textarea id="content" rows="5" placeholder="Conteúdo" required></textarea>
+					<div class="form-actions">
+						<button type="submit" class="btn primary">Publicar</button>
+						<button type="button" id="clearBtn" class="btn">Limpar</button>
+					</div>
+				</form>
+			</section>
+
+			<section class="posts">
+				<h2>Posts</h2>
+				<div id="postsList" class="posts-list">
+					<!-- Posts serão renderizados aqui -->
+				</div>
+			</section>
+		</div>
+
+		<aside class="weather-panel">
+			<div class="weather-card">
+				<h2>Clima</h2>
+				<p class="weather-location">Entre Rios do Oeste, PR</p>
+				<div id="weatherStatus" class="weather-status">Carregando clima...</div>
+				<div class="weather-info">
+					<div class="weather-temp" id="weatherTemp">--°C</div>
+					<div class="weather-details" id="weatherDetails">
+						<span>Humidade: --%</span>
+						<span>Vento: -- km/h</span>
+					</div>
+				</div>
+				<p class="weather-note">Dados atualizados automaticamente usando Open-Meteo.</p>
+			</div>
+		</aside>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<div class="footer-content">
+				<span>Prof Jacque</span>
+				<div class="footer-logos">
+					<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" title="Documentação HTML — MDN (pt-BR)" target="_blank" rel="noopener noreferrer"><img class="tech-logo footer-logo" src="assets/html5.svg" alt="HTML5 — documentação MDN (pt-BR)" title="HTML5 — documentação MDN (pt-BR)"></a>
+					<a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" title="Documentação CSS — MDN (pt-BR)" target="_blank" rel="noopener noreferrer"><img class="tech-logo footer-logo" src="assets/css3.svg" alt="CSS3 — documentação MDN (pt-BR)" title="CSS3 — documentação MDN (pt-BR)"></a>
+					<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" title="Documentação JavaScript — MDN (pt-BR)" target="_blank" rel="noopener noreferrer"><img class="tech-logo footer-logo" src="assets/js.svg" alt="JavaScript — documentação MDN (pt-BR)" title="JavaScript — documentação MDN (pt-BR)"></a>
+					<a href="https://docs.python.org/pt-br/" title="Documentação Python — docs oficiais (pt-BR)" target="_blank" rel="noopener noreferrer"><img class="tech-logo footer-logo" src="assets/python.svg" alt="Python — documentação oficial (pt-BR)" title="Python — documentação oficial (pt-BR)"></a>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
